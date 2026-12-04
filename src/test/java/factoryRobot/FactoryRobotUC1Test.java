@@ -1,8 +1,7 @@
-package TestFactoryRobot;
+package factoryRobot;
 
 import org.junit.jupiter.api.Test;
 
-import java.factoryRobot.FactoryRobotUC1;
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 

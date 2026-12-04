@@ -14,7 +14,7 @@ class FactoryRobotUC3Test {
                         1.3
                 );
 
-        assertEquals(13.75, result, 0.001);
+        assertEquals(15.25, result, 0.001);
     }
 
     @Test

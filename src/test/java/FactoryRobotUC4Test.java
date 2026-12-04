@@ -47,4 +47,19 @@ class FactoryRobotUC4Test {
                         && !state.equals("Critical")
         );
     }
+
+    @Test
+    void testMainOutput() {
+
+        PrintStream original = System.out;
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+
+        try {
+            System.setOut(new PrintStream(output));
+            FactoryRobotUC4.main(new String[]{});
+            assertTrue(output.toString().contains("Hazard Risk Score: 15.25"));
+        } finally {
+            System.setOut(original);
+        }
+    }
 }

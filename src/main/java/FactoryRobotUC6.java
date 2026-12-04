@@ -1,5 +1,3 @@
-package com.factoryrobot.uc6;
-
 /*
  * Factory Robot Hazard Analyzer - UC6
  * Handles invalid robot inputs using a custom exception.

@@ -1,4 +1,4 @@
-package java.factoryRobot;
+package factoryRobot;
 
 /*
  * Factory Robot Hazard Analyzer - UC1
